@@ -1,0 +1,10 @@
+year,tournament_name,stage_file,section_title,reason,source_path
+2022,ODESUR_Games_-_Men_-_Paraguay_2022,Round,,Match row has fewer than 5 core cells,/Users/ulan/Desktop/parser-footsal-events/outputs/championship/2022/ODESUR_Games_-_Men_-_Paraguay_2022/Round.html
+2018,Visegrad_Cup_-_A_-_Nymburk_2018,Round,,Match row has fewer than 5 core cells,/Users/ulan/Desktop/parser-footsal-events/outputs/championship/2018/Visegrad_Cup_-_A_-_Nymburk_2018/Round.html
+2019,CAF_Futsal_Cup_of_Nations_-_Qualifiers_2019,Round,,Match row has fewer than 5 core cells,/Users/ulan/Desktop/parser-footsal-events/outputs/championship/2019/CAF_Futsal_Cup_of_Nations_-_Qualifiers_2019/Round.html
+
+2001,Friendly_matches_2001,New_Phase,,Results table missing expected header rows,/Users/ulan/Desktop/parser-footsal-events/outputs/championship/2001/Friendly_matches_2001/New_Phase.html
+2010,Visegradi_Cup_-_Plzen_2010,New_Phase,,Results table missing expected header rows,/Users/ulan/Desktop/parser-footsal-events/outputs/championship/2010/Visegradi_Cup_-_Plzen_2010/New_Phase.html
+
+2021,FIFA_Futsal_World_Cup_-_Lithuania_-_Final_Tournament_2021,Final,,Results table missing expected header rows,/Users/ulan/Desktop/parser-footsal-events/outputs/championship/2021/FIFA_Futsal_World_Cup_-_Lithuania_-_Final_Tournament_2021/Final.html
+
