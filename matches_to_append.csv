@@ -1,0 +1,28 @@
+year,tournament_name,stage_file,section_title,date,team1,team2,score1,score2,winner,tooltip_raw,row_broken,source_path
+2022,ODESUR_Games_-_Men_-_Paraguay_2022,Round,Round 1,10/10/2022,Colombia,Bolivia,3,0,Team1,,false,2022/ODESUR_Games_-_Men_-_Paraguay_2022/Round.html
+2022,ODESUR_Games_-_Men_-_Paraguay_2022,Round,Round 1,10/10/2022,Argentina,Panama,4,0,Team1,,false,2022/ODESUR_Games_-_Men_-_Paraguay_2022/Round.html
+2022,ODESUR_Games_-_Men_-_Paraguay_2022,Round,Round 1,10/10/2022,Paraguay,Venezuela,3,1,Team1,,false,2022/ODESUR_Games_-_Men_-_Paraguay_2022/Round.html
+2022,ODESUR_Games_-_Men_-_Paraguay_2022,Round,Round 2,11/10/2022,Bolivia,Argentina,0,3,Team2,,false,2022/ODESUR_Games_-_Men_-_Paraguay_2022/Round.html
+2022,ODESUR_Games_-_Men_-_Paraguay_2022,Round,Round 2,11/10/2022,Colombia,Venezuela,2,2,Draw,,false,2022/ODESUR_Games_-_Men_-_Paraguay_2022/Round.html
+2022,ODESUR_Games_-_Men_-_Paraguay_2022,Round,Round 2,11/10/2022,Paraguay,Panama,4,2,Team1,,false,2022/ODESUR_Games_-_Men_-_Paraguay_2022/Round.html
+2022,ODESUR_Games_-_Men_-_Paraguay_2022,Round,Round 3,12/10/2022,Panama,Bolivia,1,4,Team2,,false,2022/ODESUR_Games_-_Men_-_Paraguay_2022/Round.html
+2022,ODESUR_Games_-_Men_-_Paraguay_2022,Round,Round 3,12/10/2022,Argentina,Venezuela,1,1,Draw,,false,2022/ODESUR_Games_-_Men_-_Paraguay_2022/Round.html
+2022,ODESUR_Games_-_Men_-_Paraguay_2022,Round,Round 3,12/10/2022,Paraguay,Colombia,2,1,Team1,,false,2022/ODESUR_Games_-_Men_-_Paraguay_2022/Round.html
+2022,ODESUR_Games_-_Men_-_Paraguay_2022,Round,Round 4,13/10/2022,Colombia,Argentina,1,4,Team2,,false,2022/ODESUR_Games_-_Men_-_Paraguay_2022/Round.html
+2022,ODESUR_Games_-_Men_-_Paraguay_2022,Round,Round 4,13/10/2022,Venezuela,Panama,0,1,Team2,,false,2022/ODESUR_Games_-_Men_-_Paraguay_2022/Round.html
+2022,ODESUR_Games_-_Men_-_Paraguay_2022,Round,Round 4,13/10/2022,Paraguay,Bolivia,5,0,Team1,,false,2022/ODESUR_Games_-_Men_-_Paraguay_2022/Round.html
+2022,ODESUR_Games_-_Men_-_Paraguay_2022,Round,Round 5,14/10/2022,Bolivia,Venezuela,2,1,Team1,,false,2022/ODESUR_Games_-_Men_-_Paraguay_2022/Round.html
+2022,ODESUR_Games_-_Men_-_Paraguay_2022,Round,Round 5,14/10/2022,Colombia,Panama,2,1,Team1,,false,2022/ODESUR_Games_-_Men_-_Paraguay_2022/Round.html
+2022,ODESUR_Games_-_Men_-_Paraguay_2022,Round,Round 5,14/10/2022,Paraguay,Argentina,1,2,Team2,,false,2022/ODESUR_Games_-_Men_-_Paraguay_2022/Round.html
+2018,Visegrad_Cup_-_A_-_Nymburk_2018,Round,Round 1,24/09/2018,Slovakia,Poland,4,2,Team1,,false,2018/Visegrad_Cup_-_A_-_Nymburk_2018/Round.html
+2018,Visegrad_Cup_-_A_-_Nymburk_2018,Round,Round 1,24/09/2018,Czechia,Hungary,5,4,Team1,,false,2018/Visegrad_Cup_-_A_-_Nymburk_2018/Round.html
+2018,Visegrad_Cup_-_A_-_Nymburk_2018,Round,Round 2,25/09/2018,Hungary,Slovakia,4,3,Team1,,false,2018/Visegrad_Cup_-_A_-_Nymburk_2018/Round.html
+2018,Visegrad_Cup_-_A_-_Nymburk_2018,Round,Round 2,25/09/2018,Czechia,Poland,5,5,Draw,,false,2018/Visegrad_Cup_-_A_-_Nymburk_2018/Round.html
+2018,Visegrad_Cup_-_A_-_Nymburk_2018,Round,Round 3,26/09/2018,Hungary,Poland,1,2,Team2,,false,2018/Visegrad_Cup_-_A_-_Nymburk_2018/Round.html
+2018,Visegrad_Cup_-_A_-_Nymburk_2018,Round,Round 3,26/09/2018,Czechia,Slovakia,3,3,Draw,,false,2018/Visegrad_Cup_-_A_-_Nymburk_2018/Round.html
+2019,CAF_Futsal_Cup_of_Nations_-_Qualifiers_2019,Round,Round 1,23/10/2019,Zambia,Angola,0,4,Team2,,false,2019/CAF_Futsal_Cup_of_Nations_-_Qualifiers_2019/Round.html
+2019,CAF_Futsal_Cup_of_Nations_-_Qualifiers_2019,Round,Round 1,26/10/2019,Mauritius,South Africa,0,6,Team2,,false,2019/CAF_Futsal_Cup_of_Nations_-_Qualifiers_2019/Round.html
+2019,CAF_Futsal_Cup_of_Nations_-_Qualifiers_2019,Round,Round 1,26/10/2019,Algeria,Libya,2,5,Team2,,false,2019/CAF_Futsal_Cup_of_Nations_-_Qualifiers_2019/Round.html
+2019,CAF_Futsal_Cup_of_Nations_-_Qualifiers_2019,Round,Round 2,29/10/2019,Angola,Zambia,9,1,Team1,,false,2019/CAF_Futsal_Cup_of_Nations_-_Qualifiers_2019/Round.html
+2019,CAF_Futsal_Cup_of_Nations_-_Qualifiers_2019,Round,Round 2,30/10/2019,South Africa,Mauritius,5,1,Team1,,false,2019/CAF_Futsal_Cup_of_Nations_-_Qualifiers_2019/Round.html
+2019,CAF_Futsal_Cup_of_Nations_-_Qualifiers_2019,Round,Round 2,30/10/2019,Libya,Algeria,7,4,Team1,,false,2019/CAF_Futsal_Cup_of_Nations_-_Qualifiers_2019/Round.html
